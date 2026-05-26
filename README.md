@@ -11,6 +11,7 @@ seguimiento posterior a la capacitacion.
 - `mensaje-final-empresa.md`: mensaje listo para enviar como cierre.
 - `resumen-cohesivo.md`: resumen estructurado de la capacitacion, demo y casos.
 - `proximos-pasos.md`: ruta sugerida para convertir el aprendizaje en pilotos.
+- `pellas-handoff-manager.docx`: documento ejecutivo en Word para compartir con gerencia.
 - `presentations/`: presentaciones listas para revisar y compartir.
 
 ## Enfoque del paquete
